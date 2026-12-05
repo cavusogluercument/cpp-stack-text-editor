@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Text Editor - C++ Debug",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/text_editor",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb",
+            "preLaunchTask": "Build Text Editor",
+            "windows": {
+                "program": "${workspaceFolder}/text_editor.exe",
+                "externalConsole": true
+            },
+            "osx": {
+                "MIMode": "lldb",
+                "miDebuggerPath": "lldb"
+            }
+        }
+    ]
+}
