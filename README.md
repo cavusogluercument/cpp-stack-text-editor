@@ -1,5 +1,5 @@
 # C++ Stack-Based Text Editor
-
+[![C++ CI](https://github.com/cavusogluercument/cpp-stack-text-editor/actions/workflows/ci.yml/badge.svg)](https://github.com/cavusogluercument/cpp-stack-text-editor/actions/workflows/ci.yml)
 ![C++](https://img.shields.io/badge/C%2B%2B-17-00599C?style=flat-square&logo=cplusplus)
 ![Build](https://img.shields.io/badge/Build-GNU%20Make-orange?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
